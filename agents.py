@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 #model setup 
-llm = ChatOpenRouter(model = "recursive/flint-v1.0:free",temperature=0)
+llm = ChatOpenRouter(model = "recursive/flint-v1.1:free",temperature=0)
 
 
 #1st agent 
